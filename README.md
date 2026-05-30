@@ -13,6 +13,8 @@ Eliminar bloatware, trackers, publicidad y servicios innecesarios de dispositivo
 | [Redmi (MIUI)](devices/redmi/) | — | — | MIUI | ✅ Completado |
 | [Lenovo Tab M10 FHD Plus](devices/lenovo-tab-m10/) | MediaTek | — | Stock Android | ✅ Completado |
 | [Poco X7](devices/poco-x7/) | MediaTek Dimensity | 16 | HyperOS V816 | ✅ Completado |
+| [Motorola Edge 40](devices/moto-edge-40/) | MediaTek Dimensity | 14 | My UX | ✅ Completado |
+| [Honor X5b Plus](devices/honor-x5b-plus/) | MediaTek G36 | 14 | MagicOS 8 | ✅ Completado |
 
 ## 🚀 Optimizaciones Comunes
 

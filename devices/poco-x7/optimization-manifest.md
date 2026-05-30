@@ -13,8 +13,9 @@
 | **Spaceflight Simulator** | `com.StefMorojna.SpaceflightSimulator` | ✅ Protegida |
 | **War Thunder Mobile** | `com.gaijingames.wtm` | ✅ Protegida |
 | **Spotify** | `com.spotify.music` | ✅ Protegida |
+| **Theme Manager (Temas)** | `com.android.thememanager` | ✅ Restaurada (29 Mayo 2026) |
 
-> ⚠️ **REGLA**: Estas 4 apps NUNCA deben ser eliminadas en futuras optimizaciones.
+> ⚠️ **REGLA**: Estas apps NUNCA deben ser eliminadas en futuras optimizaciones.
 
 ---
 
@@ -88,7 +89,7 @@
 | Guard Provider | `com.miui.guardprovider` | Antivirus con ads |
 | LBE Security | `com.lbe.security.miui` | Seguridad con ads |
 | Minus Screen | `com.mi.globalminusscreen` | Pantalla izquierda con ads |
-| Theme Manager | `com.android.thememanager` | Temas con ads |
+| ~~Theme Manager~~ | ~~`com.android.thememanager`~~ | ~~Temas con ads~~ → **RESTAURADA** el 29 Mayo 2026 (solicitado por usuario) |
 | Extra Photo | `com.miui.extraphoto` | Filtros extra |
 | Media Editor | `com.miui.mediaeditor` | Editor multimedia |
 | PowerKeeper | `com.miui.powerkeeper` | Gestión batería agresiva |
@@ -128,3 +129,13 @@
 ---
 
 > **NOTA**: Para futuras optimizaciones, SIEMPRE consultar esta lista antes de eliminar cualquier app. Las apps marcadas como "Protegidas" no deben tocarse.
+
+---
+
+## 📋 CHANGELOG
+
+| Fecha | Acción | App | Paquete |
+|-------|--------|-----|---------|
+| 17 Abril 2026 | ✅ Optimización inicial | ~61 apps eliminadas | Ver lista arriba |
+| 17 Abril 2026 | ⚡ Tuning del sistema | Animaciones 0.5x, AdGuard DNS | — |
+| 29 Mayo 2026 | 🔄 **Restaurada** | Theme Manager (Temas Xiaomi) | `com.android.thememanager` |
